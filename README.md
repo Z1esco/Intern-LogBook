@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/University-UniKL-236A87?style=flat-square" alt="University: UniKL" />
     <img src="https://img.shields.io/badge/Track-Cybersecurity-127A75?style=flat-square" alt="Track: Cybersecurity" />
     <img src="https://img.shields.io/badge/Started-19_Oct_2026-31446A?style=flat-square" alt="Started: 19 October 2026" />
-    <img src="https://img.shields.io/badge/Entries-30-476B97?style=flat-square" alt="30 entries" />
+    <img src="https://img.shields.io/badge/Entries-37-476B97?style=flat-square" alt="37 entries" />
   </p>
 </div>
 
@@ -25,7 +25,7 @@ Welcome to my **Intern LogBook**, a structured record of my cybersecurity intern
     <td width="25%"><strong>🏫 University</strong><br/>UniKL</td>
     <td width="25%"><strong>🛡️ Focus</strong><br/>Cybersecurity</td>
     <td width="25%"><strong>📅 Started</strong><br/>19 Oct 2026</td>
-    <td width="25%"><strong>📒 Days logged</strong><br/>30</td>
+    <td width="25%"><strong>📒 Days logged</strong><br/>37</td>
   </tr>
 </table>
 
@@ -48,7 +48,7 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | 09 | Thu, 29 Oct | 🔍 Web application mitigation retesting and findings validation | [Read ↗](logbook/2026/10-october/2026-10-29-day-09.md) |
 | 10 | Fri, 30 Oct | 🧪 Hack The Box Fawn practice and TwoMillion progress | [Read ↗](logbook/2026/10-october/2026-10-30-day-10.md) |
 
-### November 2026 · Weeks 03–06
+### November 2026 · Weeks 03–07
 
 | Day | Date | Activity | Entry |
 | :--: | :-- | :-- | :--: |
@@ -67,16 +67,23 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | 23 | Wed, 18 Nov | 🧪 Continued PT, remote Nessus scan of ~2,000 hosts in progress, HTB Oopsie | [Read ↗](logbook/2026/11-november/2026-11-18-day-23.md) |
 | 24 | Thu, 19 Nov | 📄 Validated findings, exploitation testing with Piranha, Burp Suite and Nessus, report generation | [Read ↗](logbook/2026/11-november/2026-11-19-day-24.md) |
 | 25 | Fri, 20 Nov | 🔁 API OTP rate limiting retest in WSL (closed), web and network PT report, continued IPT Nessus scan | [Read ↗](logbook/2026/11-november/2026-11-20-day-25.md) |
-| 28 | Thu, 26 Nov | 🔎 IPT PoC testing and true positive verification of medium, low and info findings, report updated | [Read ↗](logbook/2026/11-november/2026-11-26-day-28.md) |
+| 26 | Mon, 23 Nov | 📄 IPT and web and network PT reporting with Nessus and Dradis; IPT PoC creation | [Read ↗](logbook/2026/11-november/2026-11-23-day-26.md) |
+| 27 | Tue, 24 Nov | 🎓 Leave for convocation | [Read ↗](logbook/2026/11-november/2026-11-24-day-27.md) |
+| 28 | Wed, 25 Nov | 🔎 IPT PoC for medium, low and info findings | [Read ↗](logbook/2026/11-november/2026-11-25-day-28.md) |
+| 29 | Thu, 26 Nov | 🔎 IPT PoC testing and true positive verification of medium, low and info findings, report updated | [Read ↗](logbook/2026/11-november/2026-11-26-day-29.md) |
+| 30 | Fri, 27 Nov | 🔎 Continued IPT PoC testing and evidence recording (SSL, SSH, Apache, HTTP, Nginx) | [Read ↗](logbook/2026/11-november/2026-11-27-day-30.md) |
+| 31 | Mon, 30 Nov | 📄 IPT PoC, report content and formatting | [Read ↗](logbook/2026/11-november/2026-11-30-day-31.md) |
 
 ### December 2026 · Weeks 07–08
 
 | Day | Date | Activity | Entry |
 | :--: | :-- | :-- | :--: |
-| 31 | Tue, 1 Dec | 📄 PoC capture and report completion | [Read ↗](logbook/2026/12-december/2026-12-01-day-31.md) |
-| 34 | Fri, 4 Dec | 📝 Report and client tracker review, peer review and amendments | [Read ↗](logbook/2026/12-december/2026-12-04-day-34.md) |
-| 35 | Mon, 7 Dec | 🔁 Web application retesting with Burp Suite and client tracker update | [Read ↗](logbook/2026/12-december/2026-12-07-day-35.md) |
-| 36 | Tue, 8 Dec | 🧪 Continued web app retesting, HTB Unified practice and PT study | [Read ↗](logbook/2026/12-december/2026-12-08-day-36.md) |
+| 32 | Tue, 1 Dec | 📄 PoC capture and report completion | [Read ↗](logbook/2026/12-december/2026-12-01-day-32.md) |
+| 33 | Wed, 2 Dec | 📄 Continued PoC capture and finishing the report | [Read ↗](logbook/2026/12-december/2026-12-02-day-33.md) |
+| 34 | Thu, 3 Dec | 📝 Report formatting, findings tracker and submission for review | [Read ↗](logbook/2026/12-december/2026-12-03-day-34.md) |
+| 35 | Fri, 4 Dec | 📝 Report and client tracker review, peer review and amendments | [Read ↗](logbook/2026/12-december/2026-12-04-day-35.md) |
+| 36 | Mon, 7 Dec | 🔁 Web application retesting with Burp Suite and client tracker update | [Read ↗](logbook/2026/12-december/2026-12-07-day-36.md) |
+| 37 | Tue, 8 Dec | 🧪 Continued web app retesting, HTB Unified practice and PT study | [Read ↗](logbook/2026/12-december/2026-12-08-day-37.md) |
 
 **Browse:** [2026 overview](logbook/2026/README.md) · [October index](logbook/2026/10-october/README.md) · [November index](logbook/2026/11-november/README.md) · [December index](logbook/2026/12-december/README.md)
 
@@ -86,8 +93,8 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | :-- | :-- |
 | **Web application security** | Server-side vulnerability labs, Server-Side Request Forgery (SSRF), Path Traversal, and SQL Injection (SQLi) study |
 | **Tools and training** | Burp Suite, PortSwigger Web Security Academy, Nessus, AnyDesk, and Hack The Box (HTB) practice on Fawn, TwoMillion, Command, Redeemer, Dancing, Appointment, Sequel, Crocodile, Responder, Three, Vaccine, Oopsie, and Unified |
-| **Security assessment** | Retesting a missing Content-Security-Policy (CSP) HTTP response header finding; network service version checks for OpenSSH, ClamAV, Portainer, and Apache; web application findings validation across XSS, file upload, session security, and input validation; web application and API retesting, including rate limiting on OTP dispatch; infrastructure vulnerability scanning with Nessus; proof-of-concept testing and true positive verification of infrastructure findings; web application remediation retesting of session fixation, missing CSP, and debug mode findings |
-| **Technical documentation** | Combined four retesting reports; continued consolidating eight draft VAPT reports covering IPT, INPT, MPOS thick client, cloud, and web assessments; prepared a penetration testing draft, finalized a client black box penetration testing report, and drafted an IPT report covering identified findings; completed a report with PoC evidence, and reviewed and amended a report and client tracker after peer review |
+| **Security assessment** | Retesting a missing Content-Security-Policy (CSP) HTTP response header finding; network service version checks for OpenSSH, ClamAV, Portainer, and Apache; web application findings validation across XSS, file upload, session security, and input validation; web application and API retesting, including rate limiting on OTP dispatch; infrastructure vulnerability scanning with Nessus; writing report findings in Dradis; proof-of-concept testing and true positive verification of infrastructure findings; web application remediation retesting of session fixation, missing CSP, and debug mode findings |
+| **Technical documentation** | Combined four retesting reports; continued consolidating eight draft VAPT reports covering IPT, INPT, MPOS thick client, cloud, and web assessments; prepared a penetration testing draft, finalized a client black box penetration testing report, and drafted an IPT report covering identified findings; completed a report with PoC evidence, generated a findings tracker, and reviewed and amended a report and client tracker after peer review |
 | **Professional practice** | ISMS orientation, consulting workflows, reporting standards, and internal escalation procedures |
 
 ## 🗂️ Repository map
@@ -131,13 +138,20 @@ Intern-LogBook/
 │       │   ├── 2026-11-18-day-23.md
 │       │   ├── 2026-11-19-day-24.md
 │       │   ├── 2026-11-20-day-25.md
-│       │   └── 2026-11-26-day-28.md
+│       │   ├── 2026-11-23-day-26.md
+│       │   ├── 2026-11-24-day-27.md
+│       │   ├── 2026-11-25-day-28.md
+│       │   ├── 2026-11-26-day-29.md
+│       │   ├── 2026-11-27-day-30.md
+│       │   └── 2026-11-30-day-31.md
 │       └── 12-december/
 │           ├── README.md             # Monthly index
-│           ├── 2026-12-01-day-31.md
-│           ├── 2026-12-04-day-34.md
-│           ├── 2026-12-07-day-35.md
-│           └── 2026-12-08-day-36.md
+│           ├── 2026-12-01-day-32.md
+│           ├── 2026-12-02-day-33.md
+│           ├── 2026-12-03-day-34.md
+│           ├── 2026-12-04-day-35.md
+│           ├── 2026-12-07-day-36.md
+│           └── 2026-12-08-day-37.md
 ├── templates/
 │   └── daily-entry.md                # Template for future entries
 ├── docs/

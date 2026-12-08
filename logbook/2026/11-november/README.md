@@ -2,7 +2,7 @@
 
 [← Journal dashboard](../../../README.md) · [2026 index](../README.md) · [October 2026](../10-october/README.md)
 
-**Period covered:** 2–26 November 2026 · **Entries:** 16 · **Track:** Cybersecurity
+**Period covered:** 2–30 November 2026 · **Entries:** 21 · **Track:** Cybersecurity
 
 ## Week 03 · 2–6 November
 
@@ -38,12 +38,22 @@
 
 | Day | Date | Focus | Logbook |
 | :--: | :-- | :-- | :--: |
-| 28 | Thursday, 26 Nov | IPT proof-of-concept testing and true positive verification of medium, low and informational findings, with report updates | [Open](2026-11-26-day-28.md) |
+| 26 | Monday, 23 Nov | IPT and web application and network PT reporting with Nessus and Dradis, and IPT proof-of-concept creation with Burp Suite, WSL, Nmap/Zenmap and curl | [Open](2026-11-23-day-26.md) |
+| 27 | Tuesday, 24 Nov | Leave for convocation | [Open](2026-11-24-day-27.md) |
+| 28 | Wednesday, 25 Nov | IPT proof-of-concept for medium, low and informational findings | [Open](2026-11-25-day-28.md) |
+| 29 | Thursday, 26 Nov | IPT proof-of-concept testing and true positive verification of medium, low and informational findings, with report updates | [Open](2026-11-26-day-29.md) |
+| 30 | Friday, 27 Nov | Continued IPT proof-of-concept testing and evidence recording for SSL, SSH, Apache, HTTP and Nginx findings | [Open](2026-11-27-day-30.md) |
+
+## Week 07 · 30 November–4 December
+
+| Day | Date | Focus | Logbook |
+| :--: | :-- | :-- | :--: |
+| 31 | Monday, 30 Nov | Continued IPT proof-of-concept work, adding finding information to the report and formatting it | [Open](2026-11-30-day-31.md) |
 
 ## 🎯 Month-to-date learning
 
-Finalized a client black box penetration testing report, continued Hack The Box practice across ten machines, completed web application API retesting, and carried out remote infrastructure penetration testing using Nessus. A draft IPT report was prepared to document the identified findings, and a new web application and network penetration testing assessment began with Nessus scanning and Burp Suite validation, followed by manual Burp Suite testing of an older domain, Nmap scanning, DNS enumeration with dig and nslookup, and a large remote Nessus scan, before findings were validated, exploitation testing was performed, and a report was generated. An API retest of rate limiting on OTP dispatch was then performed from WSL and the finding was closed, the web application and network penetration testing report was written, and IPT Nessus scanning continued. Proof-of-concept testing was later carried out on the medium, low and informational IPT findings, mostly at network level, to verify true positives and update the report. Two unpaid leave days and the Deepavali public holiday were also recorded during this period. Only high-level, anonymized activities are documented.
+Finalized a client black box penetration testing report, continued Hack The Box practice across ten machines, completed web application API retesting, and carried out remote infrastructure penetration testing using Nessus. A draft IPT report was prepared to document the identified findings, and a new web application and network penetration testing assessment began with Nessus scanning and Burp Suite validation, followed by manual Burp Suite testing of an older domain, Nmap scanning, DNS enumeration with dig and nslookup, and a large remote Nessus scan, before findings were validated, exploitation testing was performed, and a report was generated. An API retest of rate limiting on OTP dispatch was then performed from WSL and the finding was closed, the web application and network penetration testing report was written, and IPT Nessus scanning continued. The IPT report was then prepared and the web application and network penetration testing report amended using Nessus and Dradis, and proof-of-concept evidence was created with Burp Suite, WSL, Nmap/Zenmap and curl. Proof-of-concept testing was carried out on the medium, low and informational IPT findings, mostly at network level, to verify true positives and update the report, followed by further evidence recording for SSL, SSH, Apache, HTTP and Nginx findings and work on the report content and formatting. Two unpaid leave days, a leave day for convocation and the Deepavali public holiday were also recorded during this period. Only high-level, anonymized activities are documented.
 
 ---
 
-<sub>Content is anonymized to protect client confidentiality. Updated through 26 November 2026.</sub>
+<sub>Content is anonymized to protect client confidentiality. Updated through 30 November 2026.</sub>
