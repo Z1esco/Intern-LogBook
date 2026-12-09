@@ -8,7 +8,7 @@ A chronological index of documented internship days during 2026. Entries follow 
 | :-- | --: | :-- | :-- |
 | **October 2026** | **10** | Onboarding, web security learning, VAPT reporting, vulnerability retesting, and HTB training including Fawn and TwoMillion | [View month ↗](10-october/README.md) |
 | **November 2026** | **21** | Web and API retesting including OTP rate limiting, infrastructure penetration testing, Nessus scanning and proof-of-concept verification, web application and network penetration testing, DNS enumeration, exploitation testing, IPT draft reporting, HTB practice, IPT reporting with Dradis, unpaid leave, leave for convocation, and Deepavali public holiday | [View month ↗](11-november/README.md) |
-| **December 2026** | **6** | Proof-of-concept capture and report completion, findings tracker and review submission, report and client tracker peer review, web application retesting with Burp Suite, client tracker updates, HTB Unified practice, and penetration testing study | [View month ↗](12-december/README.md) |
+| **December 2026** | **7** | Proof-of-concept capture and report completion, findings tracker and review submission, report and client tracker peer review, web application retesting with Burp Suite, client tracker updates, HTB Unified practice, and penetration testing study including reconnaissance | [View month ↗](12-december/README.md) |
 
 > [!IMPORTANT]
 > Client identifiers, internal deliverables, and sensitive infrastructure details must remain outside this journal.

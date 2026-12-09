@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/University-UniKL-236A87?style=flat-square" alt="University: UniKL" />
     <img src="https://img.shields.io/badge/Track-Cybersecurity-127A75?style=flat-square" alt="Track: Cybersecurity" />
     <img src="https://img.shields.io/badge/Started-19_Oct_2026-31446A?style=flat-square" alt="Started: 19 October 2026" />
-    <img src="https://img.shields.io/badge/Entries-37-476B97?style=flat-square" alt="37 entries" />
+    <img src="https://img.shields.io/badge/Entries-38-476B97?style=flat-square" alt="38 entries" />
   </p>
 </div>
 
@@ -25,7 +25,7 @@ Welcome to my **Intern LogBook**, a structured record of my cybersecurity intern
     <td width="25%"><strong>🏫 University</strong><br/>UniKL</td>
     <td width="25%"><strong>🛡️ Focus</strong><br/>Cybersecurity</td>
     <td width="25%"><strong>📅 Started</strong><br/>19 Oct 2026</td>
-    <td width="25%"><strong>📒 Days logged</strong><br/>37</td>
+    <td width="25%"><strong>📒 Days logged</strong><br/>38</td>
   </tr>
 </table>
 
@@ -84,6 +84,7 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | 35 | Fri, 4 Dec | 📝 Report and client tracker review, peer review and amendments | [Read ↗](logbook/2026/12-december/2026-12-04-day-35.md) |
 | 36 | Mon, 7 Dec | 🔁 Web application retesting with Burp Suite and client tracker update | [Read ↗](logbook/2026/12-december/2026-12-07-day-36.md) |
 | 37 | Tue, 8 Dec | 🧪 Continued web app retesting, HTB Unified practice and PT study | [Read ↗](logbook/2026/12-december/2026-12-08-day-37.md) |
+| 38 | Wed, 9 Dec | 📚 Penetration testing study focused on reconnaissance | [Read ↗](logbook/2026/12-december/2026-12-09-day-38.md) |
 
 **Browse:** [2026 overview](logbook/2026/README.md) · [October index](logbook/2026/10-october/README.md) · [November index](logbook/2026/11-november/README.md) · [December index](logbook/2026/12-december/README.md)
 
@@ -151,7 +152,8 @@ Intern-LogBook/
 │           ├── 2026-12-03-day-34.md
 │           ├── 2026-12-04-day-35.md
 │           ├── 2026-12-07-day-36.md
-│           └── 2026-12-08-day-37.md
+│           ├── 2026-12-08-day-37.md
+│           └── 2026-12-09-day-38.md
 ├── templates/
 │   └── daily-entry.md                # Template for future entries
 ├── docs/
