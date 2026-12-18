@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/University-UniKL-236A87?style=flat-square" alt="University: UniKL" />
     <img src="https://img.shields.io/badge/Track-Cybersecurity-127A75?style=flat-square" alt="Track: Cybersecurity" />
     <img src="https://img.shields.io/badge/Started-19_Oct_2026-31446A?style=flat-square" alt="Started: 19 October 2026" />
-    <img src="https://img.shields.io/badge/Entries-40-476B97?style=flat-square" alt="40 entries" />
+    <img src="https://img.shields.io/badge/Entries-44-476B97?style=flat-square" alt="44 entries" />
   </p>
 </div>
 
@@ -25,7 +25,7 @@ Welcome to my **Intern LogBook**, a structured record of my cybersecurity intern
     <td width="25%"><strong>🏫 University</strong><br/>UniKL</td>
     <td width="25%"><strong>🛡️ Focus</strong><br/>Cybersecurity</td>
     <td width="25%"><strong>📅 Started</strong><br/>19 Oct 2026</td>
-    <td width="25%"><strong>📒 Days logged</strong><br/>40</td>
+    <td width="25%"><strong>📒 Days logged</strong><br/>44</td>
   </tr>
 </table>
 
@@ -87,6 +87,10 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | 38 | Wed, 9 Dec | 📚 Penetration testing study focused on reconnaissance | [Read ↗](logbook/2026/12-december/2026-12-09-day-38.md) |
 | 39 | Thu, 10 Dec | 🔐 Reconnaissance tools study and VPN setup for IPT retesting | [Read ↗](logbook/2026/12-december/2026-12-10-day-39.md) |
 | 41 | Mon, 14 Dec | 📝 IPT report preparation, formatting and peer review submission | [Read ↗](logbook/2026/12-december/2026-12-14-day-41.md) |
+| 42 | Tue, 15 Dec | 📝 IPT and WAPT report and tracker completion, and start of a black-box EPT assessment | [Read ↗](logbook/2026/12-december/2026-12-15-day-42.md) |
+| 43 | Wed, 16 Dec | 🧪 Black-box EPT scanning, HTB Unified practice and web exploitation study | [Read ↗](logbook/2026/12-december/2026-12-16-day-43.md) |
+| 44 | Thu, 17 Dec | 🔁 WAPT retesting and draft report and tracker update | [Read ↗](logbook/2026/12-december/2026-12-17-day-44.md) |
+| 45 | Fri, 18 Dec | 🔎 Black-box EPT scanning with Nessus, findings validation, and report and tracker generation | [Read ↗](logbook/2026/12-december/2026-12-18-day-45.md) |
 
 **Browse:** [2026 overview](logbook/2026/README.md) · [October index](logbook/2026/10-october/README.md) · [November index](logbook/2026/11-november/README.md) · [December index](logbook/2026/12-december/README.md)
 
@@ -157,7 +161,11 @@ Intern-LogBook/
 │           ├── 2026-12-08-day-37.md
 │           ├── 2026-12-09-day-38.md
 │           ├── 2026-12-10-day-39.md
-│           └── 2026-12-14-day-41.md
+│           ├── 2026-12-14-day-41.md
+│           ├── 2026-12-15-day-42.md
+│           ├── 2026-12-16-day-43.md
+│           ├── 2026-12-17-day-44.md
+│           └── 2026-12-18-day-45.md
 ├── templates/
 │   └── daily-entry.md                # Template for future entries
 ├── docs/

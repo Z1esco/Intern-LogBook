@@ -2,7 +2,7 @@
 
 [← Journal dashboard](../../../README.md) · [2026 index](../README.md) · [November 2026](../11-november/README.md)
 
-**Period covered:** 1–14 December 2026 · **Entries:** 9 · **Track:** Cybersecurity
+**Period covered:** 1–18 December 2026 · **Entries:** 13 · **Track:** Cybersecurity
 
 ## Week 07 · 30 November–4 December
 
@@ -27,11 +27,15 @@
 | Day | Date | Focus | Logbook |
 | :--: | :-- | :-- | :--: |
 | 41 | Monday, 14 Dec | IPT report preparation, formatting and peer review submission | [Open](2026-12-14-day-41.md) |
+| 42 | Tuesday, 15 Dec | IPT and WAPT report and tracker completion, and start of a black-box EPT assessment | [Open](2026-12-15-day-42.md) |
+| 43 | Wednesday, 16 Dec | Black-box EPT scanning, HTB Unified practice and web exploitation study | [Open](2026-12-16-day-43.md) |
+| 44 | Thursday, 17 Dec | WAPT retesting and draft report and tracker update | [Open](2026-12-17-day-44.md) |
+| 45 | Friday, 18 Dec | Black-box EPT scanning with Nessus, findings validation, and report and tracker generation | [Open](2026-12-18-day-45.md) |
 
 ## 🎯 Month-to-date learning
 
-Proof-of-concept evidence was captured and inserted into the assessment report as the report was completed. The report was then formatted and finished, a tracker covering all findings was generated, and the draft report and tracker were sent for review. The assessment report and the client tracker in Excel were then reviewed, sent for peer review and amended. Web application retesting of previously reported findings, such as session fixation, missing Content Security Policy (CSP) and debug mode enabled, was carried out across several domains, mostly using Burp Suite, and the client tracker was updated with the retest results. The retesting continued alongside Hack The Box practice on Unified and penetration testing study, followed by further penetration testing study focused on reconnaissance. Further reconnaissance tools were then studied, and VPN configuration was started to prepare for retesting several infrastructure penetration testing findings. The IPT report for the previous week's work was then prepared, formatted to the proper report format and submitted as a draft for peer review. Only high-level, anonymized activities are documented.
+Proof-of-concept evidence was captured and inserted into the assessment report as the report was completed. The report was then formatted and finished, a tracker covering all findings was generated, and the draft report and tracker were sent for review. The assessment report and the client tracker in Excel were then reviewed, sent for peer review and amended. Web application retesting of previously reported findings, such as session fixation, missing Content Security Policy (CSP) and debug mode enabled, was carried out across several domains, mostly using Burp Suite, and the client tracker was updated with the retest results. The retesting continued alongside Hack The Box practice on Unified and penetration testing study, followed by further penetration testing study focused on reconnaissance. Further reconnaissance tools were then studied, and VPN configuration was started to prepare for retesting several infrastructure penetration testing findings. The IPT report for the previous week's work was then prepared, formatted to the proper report format and submitted as a draft for peer review. The report and tracker were then finished, all IPT and web application penetration testing (WAPT) deliverables were formatted to the proper format, and a new black-box external penetration testing (EPT) assessment was started. Scans were run for the EPT assessment alongside Hack The Box practice on Unified and web exploitation study on HTB Academy. Three WAPT retests were then performed and the draft report and tracker were updated. The EPT assessment continued with scanning using Nessus, validation of the findings using tools such as curl, Nmap and OpenSSL, and generation of a report and tracker. Only high-level, anonymized activities are documented.
 
 ---
 
-<sub>Content is anonymized to protect client confidentiality. Updated through 14 December 2026.</sub>
+<sub>Content is anonymized to protect client confidentiality. Updated through 18 December 2026.</sub>
