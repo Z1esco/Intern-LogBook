@@ -2,7 +2,7 @@
 
 [← Journal dashboard](../../../README.md) · [2026 index](../README.md) · [November 2026](../11-november/README.md)
 
-**Period covered:** 1–21 December 2026 · **Entries:** 14 · **Track:** Cybersecurity
+**Period covered:** 1–22 December 2026 · **Entries:** 15 · **Track:** Cybersecurity
 
 ## Week 07 · 30 November–4 December
 
@@ -37,11 +37,12 @@
 | Day | Date | Focus | Logbook |
 | :--: | :-- | :-- | :--: |
 | 46 | Monday, 21 Dec | On-site IPT retesting of Critical to Informational findings | [Open](2026-12-21-day-46.md) |
+| 47 | Tuesday, 22 Dec | Self-directed learning | [Open](2026-12-22-day-47.md) |
 
 ## 🎯 Month-to-date learning
 
-Proof-of-concept evidence was captured and inserted into the assessment report as the report was completed. The report was then formatted and finished, a tracker covering all findings was generated, and the draft report and tracker were sent for review. The assessment report and the client tracker in Excel were then reviewed, sent for peer review and amended. Web application retesting of previously reported findings, such as session fixation, missing Content Security Policy (CSP) and debug mode enabled, was carried out across several domains, mostly using Burp Suite, and the client tracker was updated with the retest results. The retesting continued alongside Hack The Box practice on Unified and penetration testing study, followed by further penetration testing study focused on reconnaissance. Further reconnaissance tools were then studied, and VPN configuration was started to prepare for retesting several infrastructure penetration testing findings. The IPT report for the previous week's work was then prepared, formatted to the proper report format and submitted as a draft for peer review. The report and tracker were then finished, all IPT and web application penetration testing (WAPT) deliverables were formatted to the proper format, and a new black-box external penetration testing (EPT) assessment was started. Scans were run for the EPT assessment alongside Hack The Box practice on Unified and web exploitation study on HTB Academy. Three WAPT retests were then performed and the draft report and tracker were updated. The EPT assessment continued with scanning using Nessus, validation of the findings using tools such as curl, Nmap and OpenSSL, and generation of a report and tracker. An on-site IPT retest of findings rated Critical to Informational was then carried out as part of a team, using manual commands and existing scripts. Only high-level, anonymized activities are documented.
+Proof-of-concept evidence was captured and inserted into the assessment report as the report was completed. The report was then formatted and finished, a tracker covering all findings was generated, and the draft report and tracker were sent for review. The assessment report and the client tracker in Excel were then reviewed, sent for peer review and amended. Web application retesting of previously reported findings, such as session fixation, missing Content Security Policy (CSP) and debug mode enabled, was carried out across several domains, mostly using Burp Suite, and the client tracker was updated with the retest results. The retesting continued alongside Hack The Box practice on Unified and penetration testing study, followed by further penetration testing study focused on reconnaissance. Further reconnaissance tools were then studied, and VPN configuration was started to prepare for retesting several infrastructure penetration testing findings. The IPT report for the previous week's work was then prepared, formatted to the proper report format and submitted as a draft for peer review. The report and tracker were then finished, all IPT and web application penetration testing (WAPT) deliverables were formatted to the proper format, and a new black-box external penetration testing (EPT) assessment was started. Scans were run for the EPT assessment alongside Hack The Box practice on Unified and web exploitation study on HTB Academy. Three WAPT retests were then performed and the draft report and tracker were updated. The EPT assessment continued with scanning using Nessus, validation of the findings using tools such as curl, Nmap and OpenSSL, and generation of a report and tracker. An on-site IPT retest of findings rated Critical to Informational was then carried out as part of a team, using manual commands and existing scripts, followed by a day of self-directed learning. Only high-level, anonymized activities are documented.
 
 ---
 
-<sub>Content is anonymized to protect client confidentiality. Updated through 21 December 2026.</sub>
+<sub>Content is anonymized to protect client confidentiality. Updated through 22 December 2026.</sub>
