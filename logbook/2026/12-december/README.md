@@ -2,7 +2,7 @@
 
 [← Journal dashboard](../../../README.md) · [2026 index](../README.md) · [November 2026](../11-november/README.md)
 
-**Period covered:** 1–25 December 2026 · **Entries:** 19 · **Track:** Cybersecurity
+**Period covered:** 1–28 December 2026 · **Entries:** 20 · **Track:** Cybersecurity
 
 ## Week 07 · 30 November–4 December
 
@@ -43,10 +43,16 @@
 | 49 | Thursday, 24 Dec | Leave | [Open](2026-12-24-day-49.md) |
 | 50 | Friday, 25 Dec | Christmas Day public holiday | [Open](2026-12-25-day-50.md) |
 
+## Week 11 · 28 December–1 January
+
+| Day | Date | Focus | Logbook |
+| :--: | :-- | :-- | :--: |
+| 52 | Monday, 28 Dec | HTB Academy networking study and Kali Linux tool setup | [Open](2026-12-28-day-52.md) |
+
 ## 🎯 Month-to-date learning
 
-Proof-of-concept evidence was captured and inserted into the assessment report as the report was completed. The report was then formatted and finished, a tracker covering all findings was generated, and the draft report and tracker were sent for review. The assessment report and the client tracker in Excel were then reviewed, sent for peer review and amended. Web application retesting of previously reported findings, such as session fixation, missing Content Security Policy (CSP) and debug mode enabled, was carried out across several domains, mostly using Burp Suite, and the client tracker was updated with the retest results. The retesting continued alongside Hack The Box practice on Unified and penetration testing study, followed by further penetration testing study focused on reconnaissance. Further reconnaissance tools were then studied, and VPN configuration was started to prepare for retesting several infrastructure penetration testing findings. The VPN setup was then completed and the selected IPT findings were retested. The IPT report for the previous week's work was then prepared, formatted to the proper report format and submitted as a draft for peer review. The report and tracker were then finished, all IPT and web application penetration testing (WAPT) deliverables were formatted to the proper format, and a new black-box external penetration testing (EPT) assessment was started. Scans were run for the EPT assessment alongside Hack The Box practice on Unified and web exploitation study on HTB Academy. Three WAPT retests were then performed and the draft report and tracker were updated. The EPT assessment continued with scanning using Nessus, validation of the findings using tools such as curl, Nmap and OpenSSL, and generation of a report and tracker. An on-site IPT retest of findings rated Critical to Informational was then carried out as part of a team, using manual commands and existing scripts, followed by a day of self-directed learning. Five intelligence-led penetration testing (ILPT) reports were then prepared, submitted for peer review and amended. A leave day and the Christmas Day public holiday were also recorded. Only high-level, anonymized activities are documented.
+Proof-of-concept evidence was captured and inserted into the assessment report as the report was completed. The report was then formatted and finished, a tracker covering all findings was generated, and the draft report and tracker were sent for review. The assessment report and the client tracker in Excel were then reviewed, sent for peer review and amended. Web application retesting of previously reported findings, such as session fixation, missing Content Security Policy (CSP) and debug mode enabled, was carried out across several domains, mostly using Burp Suite, and the client tracker was updated with the retest results. The retesting continued alongside Hack The Box practice on Unified and penetration testing study, followed by further penetration testing study focused on reconnaissance. Further reconnaissance tools were then studied, and VPN configuration was started to prepare for retesting several infrastructure penetration testing findings. The VPN setup was then completed and the selected IPT findings were retested. The IPT report for the previous week's work was then prepared, formatted to the proper report format and submitted as a draft for peer review. The report and tracker were then finished, all IPT and web application penetration testing (WAPT) deliverables were formatted to the proper format, and a new black-box external penetration testing (EPT) assessment was started. Scans were run for the EPT assessment alongside Hack The Box practice on Unified and web exploitation study on HTB Academy. Three WAPT retests were then performed and the draft report and tracker were updated. The EPT assessment continued with scanning using Nessus, validation of the findings using tools such as curl, Nmap and OpenSSL, and generation of a report and tracker. An on-site IPT retest of findings rated Critical to Informational was then carried out as part of a team, using manual commands and existing scripts, followed by a day of self-directed learning. Five intelligence-led penetration testing (ILPT) reports were then prepared, submitted for peer review and amended. A leave day and the Christmas Day public holiday were also recorded. The networking module on HTB Academy was then studied and Kali Linux was set up with updated tools. Only high-level, anonymized activities are documented.
 
 ---
 
-<sub>Content is anonymized to protect client confidentiality. Updated through 25 December 2026.</sub>
+<sub>Content is anonymized to protect client confidentiality. Updated through 28 December 2026.</sub>
