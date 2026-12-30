@@ -47,8 +47,8 @@
 
 | Day | Date | Focus | Logbook |
 | :--: | :-- | :-- | :--: |
-| 52 | Monday, 28 Dec | HTB Academy networking study and Kali Linux tool setup | [Open](2026-12-28-day-52.md) |
-| 53 | Tuesday, 29 Dec | Kali Linux VM study and red teaming tool setup | [Open](2026-12-29-day-53.md) |
+| 51 | Monday, 28 Dec | HTB Academy networking study and Kali Linux tool setup | [Open](2026-12-28-day-51.md) |
+| 52 | Tuesday, 29 Dec | Kali Linux VM study and red teaming tool setup | [Open](2026-12-29-day-52.md) |
 
 ## 🎯 Month-to-date learning
 

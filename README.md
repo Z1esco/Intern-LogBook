@@ -97,8 +97,8 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | 48 | Wed, 23 Dec | 📝 ILPT report preparation, peer review and amendments | [Read ↗](logbook/2026/12-december/2026-12-23-day-48.md) |
 | 49 | Thu, 24 Dec | 📅 Leave | [Read ↗](logbook/2026/12-december/2026-12-24-day-49.md) |
 | 50 | Fri, 25 Dec | 🎄 Christmas Day public holiday | [Read ↗](logbook/2026/12-december/2026-12-25-day-50.md) |
-| 52 | Mon, 28 Dec | 📚 HTB Academy networking study and Kali Linux tool setup | [Read ↗](logbook/2026/12-december/2026-12-28-day-52.md) |
-| 53 | Tue, 29 Dec | 🛠️ Kali Linux VM study and red teaming tool setup | [Read ↗](logbook/2026/12-december/2026-12-29-day-53.md) |
+| 51 | Mon, 28 Dec | 📚 HTB Academy networking study and Kali Linux tool setup | [Read ↗](logbook/2026/12-december/2026-12-28-day-51.md) |
+| 52 | Tue, 29 Dec | 🛠️ Kali Linux VM study and red teaming tool setup | [Read ↗](logbook/2026/12-december/2026-12-29-day-52.md) |
 
 **Browse:** [2026 overview](logbook/2026/README.md) · [October index](logbook/2026/10-october/README.md) · [November index](logbook/2026/11-november/README.md) · [December index](logbook/2026/12-december/README.md)
 
@@ -180,8 +180,8 @@ Intern-LogBook/
 │           ├── 2026-12-23-day-48.md
 │           ├── 2026-12-24-day-49.md
 │           ├── 2026-12-25-day-50.md
-│           ├── 2026-12-28-day-52.md
-│           └── 2026-12-29-day-53.md
+│           ├── 2026-12-28-day-51.md
+│           └── 2026-12-29-day-52.md
 ├── templates/
 │   └── daily-entry.md                # Template for future entries
 ├── docs/
