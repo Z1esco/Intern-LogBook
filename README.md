@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/University-UniKL-236A87?style=flat-square" alt="University: UniKL" />
     <img src="https://img.shields.io/badge/Track-Cybersecurity-127A75?style=flat-square" alt="Track: Cybersecurity" />
     <img src="https://img.shields.io/badge/Started-19_Oct_2026-31446A?style=flat-square" alt="Started: 19 October 2026" />
-    <img src="https://img.shields.io/badge/Entries-51-476B97?style=flat-square" alt="51 entries" />
+    <img src="https://img.shields.io/badge/Entries-52-476B97?style=flat-square" alt="52 entries" />
   </p>
 </div>
 
@@ -25,7 +25,7 @@ Welcome to my **Intern LogBook**, a structured record of my cybersecurity intern
     <td width="25%"><strong>🏫 University</strong><br/>UniKL</td>
     <td width="25%"><strong>🛡️ Focus</strong><br/>Cybersecurity</td>
     <td width="25%"><strong>📅 Started</strong><br/>19 Oct 2026</td>
-    <td width="25%"><strong>📒 Days logged</strong><br/>51</td>
+    <td width="25%"><strong>📒 Days logged</strong><br/>52</td>
   </tr>
 </table>
 
@@ -98,6 +98,7 @@ Each day follows the **UniKL logbook form**: *Title*, *Descriptions of Jobs/Task
 | 49 | Thu, 24 Dec | 📅 Leave | [Read ↗](logbook/2026/12-december/2026-12-24-day-49.md) |
 | 50 | Fri, 25 Dec | 🎄 Christmas Day public holiday | [Read ↗](logbook/2026/12-december/2026-12-25-day-50.md) |
 | 52 | Mon, 28 Dec | 📚 HTB Academy networking study and Kali Linux tool setup | [Read ↗](logbook/2026/12-december/2026-12-28-day-52.md) |
+| 53 | Tue, 29 Dec | 🛠️ Kali Linux VM study and red teaming tool setup | [Read ↗](logbook/2026/12-december/2026-12-29-day-53.md) |
 
 **Browse:** [2026 overview](logbook/2026/README.md) · [October index](logbook/2026/10-october/README.md) · [November index](logbook/2026/11-november/README.md) · [December index](logbook/2026/12-december/README.md)
 
@@ -179,7 +180,8 @@ Intern-LogBook/
 │           ├── 2026-12-23-day-48.md
 │           ├── 2026-12-24-day-49.md
 │           ├── 2026-12-25-day-50.md
-│           └── 2026-12-28-day-52.md
+│           ├── 2026-12-28-day-52.md
+│           └── 2026-12-29-day-53.md
 ├── templates/
 │   └── daily-entry.md                # Template for future entries
 ├── docs/
